@@ -1,0 +1,5 @@
+[build]
+  # Plain static page: nothing to install or compile. The page is stored as
+  # index.html.html, so publish it as index.html to have it served at "/".
+  command = "mkdir -p dist && cp index.html.html dist/index.html"
+  publish = "dist"
